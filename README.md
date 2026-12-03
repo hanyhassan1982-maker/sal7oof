@@ -17,8 +17,9 @@ https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a
 
 ## تعديل المحتوى
 
-افتح cafe-data.js لتعديل الأصناف والأسعار ورقم المحفظة ورابط InstaPay وصفحة Facebook.
-المنيو الحالية تجريبية كما في آخر نسخة منشورة من الموقع.
+افتح cafe-data.js لتعديل الأصناف والأسعار ورقم التليفون ورقم المحفظة ورابط InstaPay وصفحة Facebook.
+المنيو الحالية منقولة من المنيو المطبوعة (Salhouf-Menu-New-A3) بأقسامها الستة وأسعارها بالجنيه.
+لإضافة صنف: ضيف سطر { name: "اسم الصنف", price: 30 } جوه القسم المناسب.
 رقم المحفظة الحالي 01091321160.
 رابط InstaPay الحالي مخصص للحساب hany.7assan1982@instapay.
 facebookUrl فارغ، ويُظهر الموقع رسالة أن الرابط سيُضاف قريبًا.
@@ -36,9 +37,8 @@ facebookUrl فارغ، ويُظهر الموقع رسالة أن الرابط س
 - index.html — الصفحة الرئيسية
 - style.css — التصميم والتجاوب
 - cafe-data.js — بيانات المحتوى والدفع
-- page.js — عرض المنيو ونسخ الرقم
+- page.js — عرض المنيو وأزرار الأقسام ونسخ الرقم
 - logo.svg — لوجو سلحوف
-- michelangelo-coffee.webp — الشخصية
 - instapay.png وvodafone.svg — شعارات الدفع
 - changa-arabic.woff2 — الخط العربي
 - changa-OFL.txt — ترخيص الخط
