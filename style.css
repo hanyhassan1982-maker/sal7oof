@@ -1,0 +1,135 @@
+@font-face {
+  font-family: Changa;
+  src: url("changa-arabic.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E;
+}
+:root {
+  color-scheme: light;
+  --green: #143c31;
+  --deep: #102f25;
+  --cream: #fffcf3;
+  --yellow: #f6d86c;
+  --red: #b83427;
+  --line: #e1dfcd;
+  font: 16px/1.65 Changa, Tahoma, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--cream); color: var(--deep); }
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--red); outline-offset: 4px; }
+[hidden] { display: none !important; }
+.wrap { width: min(calc(100% - 40px), 1100px); margin-inline: auto; }
+.hero { background: #fff4ce; border-bottom: 1px solid #e9d9af; }
+.nav, .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.nav { min-height: 72px; border-bottom: 1px solid #51472c26; }
+.signature { display: inline-flex; align-items: center; text-decoration: none; }
+.signature img { display: block; }
+.nav-links { display: flex; gap: clamp(14px, 4vw, 30px); }
+.nav-links a { text-decoration: none; font-size: .92rem; font-weight: bold; }
+.hero-layout { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(14px, 5vw, 66px); align-items: center; padding-block: clamp(26px, 4.6vw, 57px); }
+h1 { margin: 0; font-size: clamp(44px, 6.7vw, 87px); font-weight: 800; line-height: 1.2; }
+.tagline { margin: 14px 0 24px; font-size: clamp(15px, 2vw, 19px); color: #4c5444; }
+.actions { display: flex; gap: 9px; flex-wrap: wrap; }
+.button { min-height: 46px; display: inline-flex; align-items: center; justify-content: center; gap: 12px; padding: 7px 19px; border: 1px solid transparent; border-radius: 50px; font: inherit; font-weight: bold; text-decoration: none; cursor: pointer; }
+.primary, .small { background: #c9e9d8; color: var(--deep); border-color: #28473c; }
+.primary:hover, .small:hover { background: #addbc4; }
+.secondary { border-color: #28473c; }
+.secondary:hover { background: #ffffff64; }
+.coffee-art { display: grid; place-items: center; }
+.cup { display: block; width: 100%; max-width: 480px; height: auto; }
+.content { padding-block: 10px 33px; }
+.panel { padding-block: 25px; scroll-margin-top: 10px; }
+.panel + .panel { border-top: 1px solid var(--line); }
+.section-heading { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 14px; margin-bottom: 15px; }
+h2 { margin: 0; font-size: clamp(29px, 4vw, 42px); line-height: 1.3; }
+.sample-label { margin: 0; background: #fae8a5; border-radius: 50px; padding: 3px 12px; font-size: .8rem; font-weight: bold; }
+#menu-content, .cards { display: grid; gap: 14px; }
+#menu-content { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.menu-group, .card { background: #fffdf6; border: 1px solid var(--line); border-radius: 16px; }
+.menu-group { padding: 15px 17px 8px; border-top: 5px solid #efd170; }
+.menu-group:nth-of-type(2) { border-top-color: #9dcdb5; }
+.menu-group:nth-of-type(3) { border-top-color: #eaa99b; }
+.menu-group h3 { margin: 0 0 5px; font-size: 1.17rem; }
+.menu-item { display: flex; justify-content: space-between; gap: 8px; padding: 9px 0; font-size: .93rem; }
+.menu-item + .menu-item { border-top: 1px dashed var(--line); }
+.menu-item b { color: #a32f24; white-space: nowrap; }
+.menu-image, .notice { grid-column: 1 / -1; }
+.menu-image { display: block; width: 100%; height: auto; border-radius: 12px; }
+.notice { margin: 0; }
+.cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.card { display: flex; align-items: center; gap: 16px; padding: 16px; }
+.card h3 { margin: 0 0 3px; font-size: 1.15rem; }
+.card p { margin: 0; color: #564a3d; font-size: .9rem; }
+.mark { flex: 0 0 76px; height: 64px; display: grid; place-items: center; border-radius: 12px; }
+.vodafone .mark { background: #fff0ee; }
+.instapay .mark { background: #f4e9fc; }
+.mark img { max-width: 100%; object-fit: contain; }
+.small { margin-top: 8px; }
+.footer { background: #dceee2; color: var(--deep); padding-block: 18px; }
+.footer .signature { background: #fff4ce; border-radius: 8px; padding: 4px 8px; }
+.social { display: flex; align-items: center; gap: 10px; font-size: .86rem; }
+.social svg { flex: 0 0 auto; }
+.social p { margin: 0; }
+@media (max-width: 760px) {
+  .hero-layout { gap: 20px; }
+  #menu-content { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 530px) {
+  .wrap { width: calc(100% - 30px); }
+  .hero-layout { grid-template-columns: 1fr; padding-block: 23px; }
+  h1 { font-size: clamp(40px, 10vw, 55px); }
+  .tagline { margin-bottom: 13px; }
+  .cup { width: min(100%, 250px); }
+  #menu-content, .cards { grid-template-columns: 1fr; }
+  .footer-inner { flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.michelangelo {
+  position: fixed;
+  inset-inline-end: max(12px, env(safe-area-inset-left));
+  bottom: 0;
+  z-index: 5;
+  width: clamp(108px, 14vw, 188px);
+  pointer-events: none;
+}
+.mascot-art { display: block; width: 100%; height: auto; }
+.mascot-sign {
+  position: relative;
+  width: 84%;
+  margin: -11% auto 0;
+  padding: 2px 9px;
+  background: #fff4ce;
+  border: 1px solid #b18451;
+  border-radius: 12px 12px 0 0;
+}
+.mascot-sign img { display: block; width: 100%; height: auto; }
+.footer-inner { padding-inline-end: clamp(108px, 14vw, 188px); }
+
+.card .payment-number {
+  color: var(--deep);
+  font: 700 1.05rem/1.5 system-ui, sans-serif;
+  letter-spacing: .045em;
+  margin-block: 4px;
+}
+.payment-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  margin-block-start: 7px;
+  padding: 6px 12px;
+  border: 1px solid #cbdfd3;
+  border-radius: 12px;
+  background: #e8f3ec;
+  color: var(--deep);
+  font: 700 .84rem/1.4 Changa, Tahoma, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+.payment-action:hover { background: #d6ebdf; }
+.app-action { background: #513075; color: #fff; border-color: #513075; }
+.app-action:hover { background: #3f205e; }
